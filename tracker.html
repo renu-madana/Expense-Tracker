@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"> ExpenseTracker</div>
+      <ul class="nav-links">
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#add-expense">Add Expense</a></li>
+        
+      </ul>
+      <div class="nav-right">
+        <button id="logoutBtn">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Dashboard Section -->
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+
+      <!-- Income Form -->
+      <form id="incomeForm">
+        <label for="income">Enter Your Income:</label><br>
+        <input type="number" id="income" required>
+        <button type="submit">Set Income</button>
+      </form>
+
+      <div class="summary">
+        <p><strong>Balance:</strong> ₹<span id="balance">0</span></p>
+        <p><strong>Total Expenses:</strong> ₹<span id="total-expenses">0</span></p>
+        <p><strong>Income:</strong> ₹<span id="display-income">0</span></p>
+      </div>
+    </section>
+
+    <!-- Add Expense Section -->
+    <section id="add-expense">
+      <h2>Add Expense</h2>
+      <form id="expenseForm">
+        <label for="title">Expense Title:</label><br>
+        <input type="text" id="title" required><br><br>
+
+        <label for="amount">Amount:</label><br>
+        <input type="number" id="amount" required><br><br>
+
+        <label for="category">Category:</label><br>
+        <select id="category" required>
+          <option value="Food">Food</option>
+          <option value="Transport">Transport</option>
+          <option value="Shopping">Shopping</option>
+          <option value="Bills">Bills</option>
+          <option value="Other">Other</option>
+        </select><br><br>
+
+        <button type="submit">Add Expense</button>
+      </form>
+
+      <!-- Expense List -->
+      <h3>My Expenses</h3>
+      <table border="1" width="100%">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Amount</th>
+            <th>Category</th>
+          </tr>
+        </thead>
+        <tbody id="expenseList">
+          <!-- Added expenses will show here -->
+        </tbody>
+      </table>
+    </section>
+
+   
+  </main>
+
+  <!-- Footer  -->
+  <footer>
+    <p>&copy; 2025 Expense Tracker | Built using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

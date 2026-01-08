@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker - Login</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <h1>Welcome to ExpenseTracker</h1>
+    <h3>Please enter your details</h3>
+
+    <!-- Login Form -->
+    <form id="loginForm">
+      <div class="mb-3">
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" class="form-control" placeholder="Enter email" name="email" required>
+      </div>
+
+      <div class="mb-4">
+        <label for="password">Password:</label><br>
+        <input type="password" class="form-control" id="password" placeholder="Password" required>
+      </div>
+
+      <div class="form-check mb-3">
+        <input type="checkbox" class="form-check-input" id="showPassword">
+        <label class="form-check-label" for="showPassword">Show Password</label>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <h4>Don't have an account? <a href="signup.html">Sign up here</a></h4>
+  </div>
+
+  <script>
+    // Show / Hide password
+    const showPassword = document.getElementById("showPassword");
+    const passwordField = document.getElementById("password");
+
+    showPassword.addEventListener("change", function() {
+      passwordField.type = this.checked ? "text" : "password";
+    });
+
+    // Dummy login (replace with backend later)
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Login successful! (Backend integration pending)");
+    });
+  </script>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      window.location.href = "tracker.html"; // redirect
+    });
+  </script>
+</body>
+</html>

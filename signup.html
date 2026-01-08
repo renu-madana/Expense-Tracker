@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker - Sign Up</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <h1>Welcome to ExpenseTracker</h1>
+    <h3>Create your account</h3>
+
+    <!-- Signup Form -->
+    <form id="signupForm">
+      <div class="mb-3">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" class="form-control" placeholder="Enter username" name="username" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" class="form-control" placeholder="Enter email" name="email" required>
+      </div>
+
+      <div class="mb-4">
+        <label for="password">Password:</label><br>
+        <input type="password" class="form-control" id="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="btn">Sign Up</button>
+    </form>
+
+    <h4>Already have an account? <a href="index.html">Login</a></h4>
+  </div>
+
+  <script>
+    // Dummy signup (replace with backend later)
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Signup successful! (Backend integration pending)");
+    });
+  </script>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      window.location.href = "tracker.html"; // redirect
+    });
+  </script>
+</body>
+</html>
